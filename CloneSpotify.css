@@ -1,0 +1,141 @@
+.Header{
+    display: flex;
+ position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+ 
+    height: 64px;
+   background-color: black;
+   align-items: center;
+
+}
+
+
+.home{
+    border-radius: 20px;
+   height: 40px;
+    width: 40px;
+  margin-right: 5px;
+  margin-left: 10px;
+  background-color: gray;
+cursor: pointer;
+}
+
+
+
+
+
+.search{
+    padding-top: 6px;
+ background-image: black;
+ position: absolute;
+ right: 405px;
+ cursor: pointer;
+
+
+}
+.container{
+    position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+input[type="text"] {
+    padding-left: 60px;
+    padding-top: 6px;
+     padding-bottom: 6px;
+    border: none;
+  
+    background-color: #2a2a2a;
+    color: white;
+    font-size: 15px;
+ 
+}
+.Pre{
+    border-radius: 18px;
+ background-color: white;
+font-weight: bold;
+height: 37px;
+width: 160px;
+cursor: pointer;
+}
+.right{
+    padding-right: 10px;
+    display: flex;
+  
+  
+}
+.Pre,.install,.notification,.friend{
+
+    margin-right: 12px;
+   
+}
+.install{
+    color: white;
+    background-color: black;
+     border-radius: 8px;
+     border: none;
+     cursor: pointer;
+}
+.profile{
+    border-radius: 16px;
+ height: 32px;
+    width: 32px;
+    cursor: pointer;
+}
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left:60px;
+    margin-left: 200px;
+   
+  
+}
+.type{
+    height: 40px;
+    width: 400px;
+    border-radius: 40px;
+}
+.search{
+    height: 48px;
+    width: 48px;
+    border-radius: 40px;
+
+
+}
+.store{
+    height: 32px;
+    width: 32px;
+  position: absolute;
+  right: 15px;
+padding-top: 10px;
+cursor: pointer;
+}
+.friend{
+    height: 32px;
+    width: 32px;
+    cursor: pointer;
+}
+.logo{
+    height: 32px;
+    width: 32px;
+}
+.notification{
+    height: 32px;
+    width: 32px;
+    cursor: pointer;
+}
